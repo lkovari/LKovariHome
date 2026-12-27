@@ -16,6 +16,6 @@ import { AngularVersionComponent } from '../angular-version/angular-version.comp
 })
 export class HeaderComponent {
   protected readonly errorNotification = inject(ErrorNotificationService);
-  lastUpdateDate = new Date('11/11/2026 05:33 AM');
+  lastUpdateDate = new Date('12/27/2026 08:44 PM');
   lastUpdateTooltip = 'CV. update, Mobile Store Presence';
 }
